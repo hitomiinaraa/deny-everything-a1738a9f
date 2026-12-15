@@ -319,3 +319,4 @@ const parts = [
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.png", Buffer.concat(parts));
 console.log("wrote /output/entry.png");
+// A quiet kiln cools while the first light touches the studio shelves.
